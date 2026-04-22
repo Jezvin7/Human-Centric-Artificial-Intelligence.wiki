@@ -1,11 +1,11 @@
 # Project 1: Automated Machine Learning Interface
 
-## 🎯 Project Objective
+## Project Objective
 To build a human-centric Django application that allows users to upload datasets, visualize features, and train machine learning models without writing code.
 
 ---
 
-## 🏗️ Implementation Details
+## Implementation Details
 
 ### Task 1: Team Identification
 * **Logic:** Modified the `home/views.py` to pass member data dynamically.
