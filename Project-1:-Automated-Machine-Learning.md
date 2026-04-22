@@ -19,8 +19,12 @@ To build a human-centric Django application that allows users to upload datasets
 
 ### Task 3: Data Handling & Visualization
 * **File Support:** `.csv` upload functionality.
+* **Dataset Overview:** Automated statistical summary of features and targets.
+* **Data Preview:** Interactive table view of the raw dataset structure.
 * **Visualization:** 
   * Automated generation of Scatter Plots.
+  * Dynamic scatter plots and data distribution charts (via Matplotlib/ChartJS).
+
 
 ### Task 4: Supervised Learning Pipeline (Upcoming)
 * **Goal:** Allow users to select target variables and feature columns.
