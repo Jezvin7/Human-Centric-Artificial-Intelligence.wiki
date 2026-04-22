@@ -3,7 +3,7 @@
 ## Project Objective
 
 To build a human-centric Django application that allows users to upload datasets, visualize features, and train machine learning models.
----
+
 
 ## Implementation Details
 
