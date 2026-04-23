@@ -8,9 +8,8 @@ To build a human-centric Django application that allows users to upload datasets
 ## Implementation Details
 
 ### Task 1: Team Identification
-* **Logic:** Modified the `home/views.py` to pass member data dynamically.
+* **Logic:** Modified the `home/views.py` to pass member data.
 * **Members:** Jesvin Varghese & Shashank Mallappa Gujjal.
-* **Route:** Accessible via the root `/` or `/home` URL.
 
 ### Task 2: Application Structure
 * **App Name:** `project1`
