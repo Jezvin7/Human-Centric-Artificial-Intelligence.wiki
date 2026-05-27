@@ -25,9 +25,12 @@ To build a human-centric Django application that allows users to upload datasets
   * Dynamic scatter plots and data distribution charts (via Matplotlib/ChartJS).
 
 
-### Task 4: Supervised Learning Pipeline (Upcoming)
-* **Goal:** Allow users to select target variables and feature columns.
-* **Models:** Implementation of Scikit-Learn algorithms (Regression/Classification).
+### Task 4: Supervised Learning Pipeline
+* **Goal:** Provide an end-to-end supervised learning workflow after dataset upload and visualization.
+* **Model Selection:** Users can select multiple Scikit-Learn models such as Logistic Regression, Random Forest, KNN, SVM, and Decision Tree.
+* **Pipeline Control:** Users can adjust the train/test split and test basic hyperparameters for KNN, Random Forest, and Decision Tree.
+* **Evaluation:** Models are evaluated using suitable classification or regression metrics and compared through result cards and a Chart.js performance chart.
+* **Validation & Feedback:** The interface includes input validation, loading feedback, and session reset support.
 
 ---
 
