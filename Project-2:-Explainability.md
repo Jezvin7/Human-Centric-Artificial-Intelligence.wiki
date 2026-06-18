@@ -1,5 +1,3 @@
-# Project 2: Explainability
-
 ## Overview
 
 Project 2 focuses on model interpretability and model complexity using the Palmer Penguins dataset. The goal is to classify penguin species while allowing the user to observe the trade-off between predictive performance and model simplicity.
