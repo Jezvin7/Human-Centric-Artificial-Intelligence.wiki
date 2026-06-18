@@ -2,8 +2,6 @@
 Welcome to the official wiki for Group: **Jesvin & Shashank**. 
 
 ## Project Navigation
-* [[Project 1: Automated Machine Learning]]
-
-
-* **Framework:** Django 
+* [[Project 1: Automated Machine Learning]] 
+* [[Project 2: Explainability]]
 
