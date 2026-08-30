@@ -123,3 +123,27 @@ The Project 2 interface includes:
 The trained model table is used to make the λ-based selection transparent. It shows the accuracy, complexity, and selection score for each trained candidate model.
 
 ---
+
+## Task 4: Counterfactual Explanations
+
+The interface includes a **Counterfactual Explanations** section. The user can select a test-set example and a desired target species.
+
+Counterfactuals are generated using the currently selected model type and λ value. New samples are created locally around the selected instance, passed through the model, and only samples predicted as the desired target species are kept.
+
+The valid counterfactuals are ranked using MAD-weighted L1 distance
+The interface shows the original instance, current prediction, target species, closest counterfactual examples, and their distances.
+
+---
+
+## Task 5: Feature Effect Plots
+
+The interface includes a **Feature Effect Plots** section. The user can select one numerical feature and view both:
+
+* Partial Dependence Plot (PDP)
+* Accumulated Local Effects (ALE) plot
+
+Each plot shows three curves, one for each species: Adelie, Gentoo, and Chinstrap.
+
+PDP is computed by changing the selected feature over a value grid and averaging the predicted probabilities. ALE is computed using discretized feature intervals and accumulated local prediction changes.
+
+For logistic regression, partial derivatives can be computed analytically because the model is differentiable. For decision trees, discretization is needed because the prediction function is piecewise constant. In this implementation, ALE is computed with discretized finite differences for both model types.
