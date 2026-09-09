@@ -1,4 +1,3 @@
-# Project 3: Active Learning for Learning-to-Defer
 
 ## Overview
 
